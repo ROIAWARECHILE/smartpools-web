@@ -1599,37 +1599,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .spa-panel { animation: none; } .spa-typing span { animation: none; } }
 
-/* ---------- financiamiento (Salvum, Grupo BBVA) ---------- */
-.fin { position: relative; overflow: hidden; padding: 120px 0; color: #fff;
-  background: radial-gradient(ellipse 80% 70% at 15% 0%, #0f6f9e, transparent 60%), linear-gradient(160deg, #0a4e73 0%, #072e45 60%, #04202f 100%); }
-.fin__glow { position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(circle 40vw at 85% 110%, rgba(76, 201, 228, .28), transparent 70%); }
-.fin__grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 48px; align-items: center; width: min(1180px, 100% - 2 * var(--gutter)); }
-.fin__main .eyebrow { color: var(--aqua); }
-.fin .h2--light { margin-top: 12px; }
-.fin__lead { margin-top: 20px; max-width: 42ch; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.55; color: rgba(255, 255, 255, .88); }
-.fin__lead b { color: #fff; font-weight: 700; }
-.fin__big { display: flex; gap: 40px; margin-top: 30px; }
-.fin__stat b { display: block; font-size: clamp(2.8rem, 4.6vw, 4rem); font-weight: 800; line-height: 1; letter-spacing: -.02em;
-  background: linear-gradient(120deg, #9af3ff, #35d0f0); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; filter: drop-shadow(0 4px 20px rgba(53, 208, 240, .4)); }
-.fin__stat span { display: block; margin-top: 6px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 255, 255, .7); }
-.fin__cta { margin-top: 36px; }
-.fin__card { background: rgba(255, 255, 255, .97); color: #10243a; border-radius: 22px; padding: 30px 30px 26px; box-shadow: 0 40px 80px -36px rgba(0, 20, 40, .7); }
-.fin__card-h { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); }
-.fin__reqs { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
-.fin__reqs li { display: flex; align-items: center; gap: 12px; font-size: 16px; color: #243247; }
-.fin__reqs li b { font-weight: 800; color: #0a3d5c; }
-.fin__reqs svg { flex: none; width: 24px; height: 24px; padding: 4px; border-radius: 50%; background: #e1f3f9; fill: none; stroke: var(--blue); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; box-sizing: border-box; }
-.fin__partner { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e6edf4; }
-.fin__partner span { font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: #6b7891; }
-.fin__partner img { display: block; margin-top: 10px; width: auto; height: 42px; }
-.fin__note { margin: 16px 0 0; font-size: 11.5px; line-height: 1.5; color: #8392a6; }
-@media (max-width: 860px) {
-  .fin { padding: 90px 0; }
-  .fin__grid { grid-template-columns: 1fr; gap: 32px; }
-  .fin__big { gap: 28px; }
-  .fin__card { padding: 24px 22px; }
-}
 @media (max-width: 1150px) { .nav__links { gap: 22px; } }
 
 /* ---------- "en casa": letras blancas con ola de agua (como el footer) ---------- */
@@ -1660,19 +1629,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
 .ficha__scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: #eef3f7; }
 .ficha__img { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) { .ficha { padding: 8px; } .ficha__box { max-height: calc(100svh - 16px); } .ficha__dl span { display: none; } .ficha__dl { padding: 8px; } }
-
-/* ---------- financiamiento destacado (modal + resumen) ---------- */
-.modal__fin { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px 15px; border-radius: 14px; background: linear-gradient(100deg, #eaf6fb, #e6f0fb); border: 1px solid #cfe6f1; color: var(--navy); font-size: 13.5px; line-height: 1.35; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
-.modal__fin:hover { border-color: #9cc7da; background: #e0f0f8; }
-.modal__fin > svg:first-child { flex: none; width: 32px; height: 32px; padding: 7px; border-radius: 9px; background: var(--blue); color: #fff; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.modal__fin span { flex: 1; }
-.modal__fin b { color: var(--pool-light); }
-.modal__fin .i-arrow { flex: none; width: 17px; height: 17px; fill: none; stroke: var(--blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s var(--ease); }
-.modal__fin:hover .i-arrow { transform: translateX(3px); }
-.sum__fin { display: flex; align-items: flex-start; gap: 9px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed #d6e2ea; font-size: 13px; color: #33465c; line-height: 1.45; }
-.sum__fin svg { flex: none; width: 19px; height: 19px; margin-top: 1px; fill: none; stroke: var(--blue); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.sum__fin b { color: var(--navy); }
-.sum__fin a { color: var(--blue); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- p50: pulido visual ---------- */
 /* 1. medidas y nombre de la tarjeta en una sola línea */
@@ -1777,7 +1733,7 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
     // Escritorio: librerías pedidas desde aquí con prioridad baja y main.js al terminar de leer la página (equivale a defer).
     // Celular: todo se carga con el primer gesto del visitante (o a los 8 s), para no bloquear el primer pintado.
     (function () {
-      var srcs = ['https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/DrawSVGPlugin.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js', 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js', 'js/main.js?v=20261205a'];
+      var srcs = ['https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/DrawSVGPlugin.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js', 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js', 'js/main.js?v=20261205b'];
       function add(u, prio) { var el = document.createElement('script'); el.src = u; el.async = false; if (prio) el.fetchPriority = prio; document.head.appendChild(el); }
       function load() { srcs.forEach(function (u) { add(u, 'low'); }); }
       var phone = window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)').matches;
@@ -1827,7 +1783,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
     <a class="nav__logo" href="#inicio" aria-label="Smart Pools, inicio"><img class="nav__logo-light" src="assets/img/logo-light.svg" alt="Smart Pools" width="2028" height="312"><img class="nav__logo-dark" src="assets/img/logo.svg" alt="" width="2028" height="312"></a>
     <nav class="nav__links" aria-label="Principal">
       <a href="#modelos">Modelos</a>
-      <a href="#financiamiento">Financiamiento</a>
       <a href="#fibra">Fibra Reforzada</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
@@ -1841,7 +1796,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
   <div class="menu" id="menu" aria-hidden="true" data-lenis-prevent>
     <nav class="menu__links" aria-label="Menú móvil">
       <a href="#modelos">Modelos</a>
-      <a href="#financiamiento">Financiamiento</a>
       <a href="#fibra">Fibra Reforzada</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto">Contacto</a>
@@ -1976,37 +1930,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
         <p class="wrap cat__planhint"><svg viewBox="0 0 44 26" aria-hidden="true"><rect x="1.5" y="1.5" width="41" height="23" rx="5"/><path d="M33 5v16M37 5v16"/></svg><span><b>La vista en planta te ayuda a comparar las formas.</b> Mira el tamaño, la proporción y dónde va la escalera de cada modelo.</span></p>
         <div class="cat__grid" id="catalogo"></div>
         <p class="cat__empty" hidden>Estamos preparando nuevos modelos en esta categoría. <a href="#contacto">Escríbenos</a> y te asesoramos.</p>
-      </div>
-    </section>
-
-    <!-- ============ FINANCIAMIENTO: Salvum (Grupo BBVA) ============ -->
-    <section class="fin" id="financiamiento">
-      <div class="fin__glow" aria-hidden="true"></div>
-      <div class="wrap fin__grid">
-        <div class="fin__main">
-          <p class="eyebrow eyebrow--aqua">Financiamiento</p>
-          <h2 class="h2 h2--light">Tu piscina este verano,<br><em>con pie $0</em></h2>
-          <p class="fin__lead">Financia <b>hasta el 100%</b> de tu proyecto con Salvum, Grupo BBVA. Arma tu piscina ahora y págala en cuotas a tu medida, sin pagar un peso de entrada.</p>
-          <div class="fin__big">
-            <div class="fin__stat"><b>100%</b><span>financiado</span></div>
-            <div class="fin__stat"><b>$0</b><span>de pie</span></div>
-          </div>
-          <a class="btn btn--cta fin__cta" href="https://wa.me/56976146262?text=Hola,%20quiero%20financiar%20mi%20piscina%20con%20Salvum%20%28Grupo%20BBVA%29.%20%C2%BFMe%20ayudan%3F" target="_blank" rel="noopener">Consultar mi financiamiento <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <aside class="fin__card">
-          <p class="fin__card-h">Requisitos</p>
-          <ul class="fin__reqs">
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Renta desde <b>$600.000</b></span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>6 meses</b> de antigüedad laboral</span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Hasta <b>70 años</b></span></li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Sin DICOM</b></span></li>
-          </ul>
-          <div class="fin__partner">
-            <span>Financiamiento otorgado por</span>
-            <img src="assets/img/salvum.webp" alt="Salvum, Grupo BBVA" width="720" height="200" loading="lazy">
-          </div>
-          <p class="fin__note">Sujeto a evaluación y aprobación de Salvum (Grupo BBVA).</p>
-        </aside>
       </div>
     </section>
 
@@ -2358,7 +2281,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
               <p class="form__done-sumhead"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Tu cotización referencial</p>
               <ul class="sum__lines form__done-lines"></ul>
               <p class="form__done-note">Valores referenciales con IVA. Para cambiar algo o confirmar tu proyecto, escríbenos por WhatsApp.</p>
-              <p class="sum__fin"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>Este monto lo puedes <b>financiar hasta el 100%</b>, con pie $0 (Salvum, Grupo BBVA). <a href="#financiamiento">Ver financiamiento</a></span></p>
             </div>
             <div class="form__done-ctas">
               <a class="btn btn--wa form__done-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1a12.9 12.9 0 0 0 6.1 1.5c7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>Hablar por WhatsApp</a>
@@ -2385,7 +2307,7 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
     <nav class="wrap footer__models" aria-label="Modelos de piscinas"><a href="/piscinas"><b>Modelos y precios</b></a><a href="/piscinas/praia">Praia 12 × 4 m</a><a href="/piscinas/ipanema">Ipanema 10,5 × 3,4 m</a><a href="/piscinas/los-roques">Los Roques 10 × 3,4 m</a><a href="/piscinas/floripa">Floripa 8,3 × 3,3 m</a><a href="/piscinas/catalonia">Catalonia 8 × 3,4 m</a><a href="/piscinas/krabi">Krabi 8 × 3,4 m</a><a href="/piscinas/mancora">Mancora 7,4 × 3,4 m</a><a href="/piscinas/rio">Rio 7 × 3,4 m</a><a href="/piscinas/mykonos">Mykonos 6 × 3 m</a><a href="/piscinas/tulum">Tulum 6 × 3 m</a><a href="/piscinas/buzios">Buzios 5,5 × 3 m</a><a href="/piscinas/san-alfonso">San Alfonso 5 × 2,5 m</a><a href="/piscinas/maui">Maui 4 × 2,5 m</a><a href="/piscinas/camboriu">Camboriu 3,5 × 2,5 m</a><a href="/piscinas/ibiza">Ibiza 2,5 × 2,5 m</a></nav>
     <div class="wrap footer__row">
       <p>Contiene tus mejores momentos</p>
-      <nav aria-label="Pie de página"><a href="#modelos">Modelos</a><a href="#financiamiento">Financiamiento</a><a href="#fibra">Fibra Reforzada</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><a href="privacidad.html">Privacidad</a></nav>
+      <nav aria-label="Pie de página"><a href="#modelos">Modelos</a><a href="#fibra">Fibra Reforzada</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><a href="privacidad.html">Privacidad</a></nav>
       <p>© 2026 Smart Pools · <a href="https://maps.app.goo.gl/DZJdVQGCZoHJM8gQA" target="_blank" rel="noopener">Gral. Las Heras 1610, oficina 802, Santiago</a></p>
     </div>
   </footer>
@@ -2461,11 +2383,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
           <div class="modal__tier is-top"><i>El más vendido</i><span>Proyecto Con Bordes</span><small>+ borde perimetral en Fulget, Pastelón o Deck de pino impregnado</small><b></b></div>
           <div class="modal__tier"><span>Proyecto Climatizado</span><small>+ bomba de calor inverter eficiente</small><b></b></div>
         </div>
-        <a class="modal__fin" href="#financiamiento">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-          <span><b>Financia hasta el 100%</b> · pie $0, en cuotas con Salvum (Grupo BBVA)</span>
-          <svg class="i-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
         <p class="modal__note">Valores "desde", con IVA, a confirmar con inspección digital. Transporte según ubicación. No incluye retiro de escombros, agua ni relleno adicional.</p>
         <div class="modal__actions">
           <a class="btn btn--cta modal__quote" href="#contacto">Cotizar este modelo
@@ -2487,6 +2404,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
   </div>
 
   <script src="js/medicion.js?v=1" defer></script>
-  <script src="js/asistente.js?v=20261205a" defer></script>
+  <script src="js/asistente.js?v=20261205b" defer></script>
 </body>
 </html>
