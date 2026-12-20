@@ -1733,7 +1733,7 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
     // Escritorio: librerías pedidas desde aquí con prioridad baja y main.js al terminar de leer la página (equivale a defer).
     // Celular: todo se carga con el primer gesto del visitante (o a los 8 s), para no bloquear el primer pintado.
     (function () {
-      var srcs = ['https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/DrawSVGPlugin.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js', 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js', 'js/main.js?v=20261219a'];
+      var srcs = ['https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/DrawSVGPlugin.min.js', 'https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js', 'https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js', 'js/main.js?v=20261219b'];
       function add(u, prio) { var el = document.createElement('script'); el.src = u; el.async = false; if (prio) el.fetchPriority = prio; document.head.appendChild(el); }
       function load() { srcs.forEach(function (u) { add(u, 'low'); }); }
       var phone = window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)').matches;
@@ -2265,7 +2265,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
               <span class="phone"><span class="phone__pre">+56 9</span><input id="f-telefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel-national" required placeholder="1234 5678" maxlength="16"></span>
               <em class="field__err">Escribe los 8 dígitos de tu celular.</em>
             </label>
-            <label class="field"><span>Correo <small>(opcional)</small></span><input id="f-correo" name="correo" type="email" autocomplete="email"><em class="field__err">Revisa el formato del correo.</em></label>
             <label class="field"><span>Algo más que debamos saber <small>(opcional)</small></span><textarea id="f-mensaje" name="mensaje" rows="2" placeholder="Medidas del patio, plazos, dudas…"></textarea></label>
             <label class="check"><input id="f-acepta" type="checkbox" name="acepta" required><span>Acepto que Smart Pools use mis datos para responder esta solicitud (<a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>).</span></label>
             <div class="form__actions">
@@ -2404,6 +2403,6 @@ html:has(.nav--hidden) .cat .cat__filter { top: 12px; }
   </div>
 
   <script src="js/medicion.js?v=1" defer></script>
-  <script src="js/asistente.js?v=20261219a" defer></script>
+  <script src="js/asistente.js?v=20261219b" defer></script>
 </body>
 </html>
